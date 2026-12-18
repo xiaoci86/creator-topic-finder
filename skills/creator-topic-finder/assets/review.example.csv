@@ -1,0 +1,4 @@
+account,post_id,hours,topic,views,bookmarks,reader_questions,minutes
+demo,example1,24,图文教程,1000,20,4,35
+demo,example2,24,图文教程,500,5,,25
+demo,example1,168,图文教程,2500,38,6,35

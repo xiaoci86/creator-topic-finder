@@ -1,4 +1,4 @@
 interface:
-  display_name: "小辞的选题助手"
-  short_description: "从经历、评论、收藏和热点里挖选题，帮你选一条并写好开头和提纲"
-  default_prompt: "用 $creator-topic-finder 帮我从这份材料里找三个不同的选题，挑一个今天能发的，给出开头和提纲。"
+  display_name: "小辞的自媒体选题雷达"
+  short_description: "按赛道找当天热点，拆对标和读者追问，挑出能做的选题并给出开头与提纲"
+  default_prompt: "用 $creator-topic-finder 查我的赛道今天有哪些值得写的变化，推荐先发哪条，附来源、读者问题和可直接用的开头。"

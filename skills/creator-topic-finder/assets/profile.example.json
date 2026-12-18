@@ -1,0 +1,39 @@
+{
+  "audience": "做自媒体的个人创作者",
+  "goal": "兼顾收藏和曝光，半小时能完成",
+  "timezone": "Asia/Hong_Kong",
+  "keywords": [
+    "Codex",
+    "AI 工具",
+    "开源",
+    "自媒体",
+    "剪辑",
+    "选题",
+    "提示词",
+    "AI 生成",
+    "Gemini",
+    "AI 视频",
+    "创作者",
+    "教程",
+    "素材",
+    "Skill",
+    "Agent",
+    "creator",
+    "video",
+    "automation"
+  ],
+  "exclude": [
+    "空投",
+    "抽奖"
+  ],
+  "account": "",
+  "peers": [],
+  "post_ids": [],
+  "repos": [
+    "openai/codex",
+    "google-gemini/gemini-cli"
+  ],
+  "track": "ai",
+  "small_max": 10000,
+  "auto_discussions": 3
+}

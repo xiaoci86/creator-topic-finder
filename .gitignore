@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+profile.json
+snapshot.json
+signals.json
+review.csv
+.radar/
